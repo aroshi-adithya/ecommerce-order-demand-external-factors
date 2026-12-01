@@ -34,3 +34,5 @@ pytest
 - `feature/external-regressors` - marketing and weather features
 - `feature/model-tuning` - alpha search in `src/train_model.py`
 - `feature/channel-report` - web vs app error comparison
+
+Tested by Aroshi Adithya

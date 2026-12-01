@@ -1,5 +1,5 @@
 """Central place for paths and column names. Change a path here, nowhere else."""
-
+# Central place for all file paths and model settings used by the pipeline
 DATA_RAW_PATH = "data/raw/ecommerce_orders.csv"
 DATA_CLEAN_PATH = "data/processed/clean_data.csv"
 DATA_FEATURE_PATH = "data/processed/features.csv"
